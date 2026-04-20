@@ -76,7 +76,7 @@ The omitted populations are noted with a count in the output, e.g.:
 ## Example Usage and Output
 
 ```r
-source('nMonte3_aggr.R')
+source('nMonte3.R')
 getMonte('K36 - Reich 1240K.csv', 'aimsmall_superkit_k36.csv', Nbatch=5000, aggr=T, minpct=1)
 ```
 
